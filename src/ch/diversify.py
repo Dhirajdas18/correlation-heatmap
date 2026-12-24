@@ -9,8 +9,9 @@
   proportion to their variance (inverse-variance weights inside each). This splits along the
   tree's branches rather than the original's halves of the ordered list, which can cut a cluster
   in two. No matrix inversion.
-- Costs: Zerodha equity delivery (as ef/04): STT 0.1% both sides, stamp 0.015% on buys, NSE and
-  SEBI charges with GST, ₹15.93 DP charge per stock sold, 0.05% slippage per side (assumed).
+- Costs: Zerodha equity delivery (as in efficient-frontier): STT 0.1% both sides, stamp 0.015% on
+  buys, NSE and SEBI charges with GST, ₹15.93 DP charge per stock sold, 0.05% slippage per side
+  (assumed).
 """
 
 import numpy as np
