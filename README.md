@@ -219,8 +219,9 @@ stamp duty, exchange charges, ₹15.93 DP charge per stock sold, 0.05% slippage)
   minimum variance; growth per unit of volatility was within 0.03 across all four.
 - **The cost of the tree:** it turned over 2.4 times its portfolio a year, paying 0.94% a year, and held
   20% in its largest stock on average.
-- **Survivorship inflates every method's growth:** these are today's NIFTY members; ef/04 runs weighting
-  methods on a point-in-time universe.
+- **Survivorship inflates every method's growth:** these are today's NIFTY members;
+  [efficient-frontier, finding 4](https://github.com/Dhirajdas18/efficient-frontier#4-after-costs-returns-were-a-draw-minimum-variance-cut-the-risk-every-year)
+  runs weighting methods on a point-in-time universe.
 
 ### 7. The US session showed up in NIFTY's opening gap, not after the open
 
